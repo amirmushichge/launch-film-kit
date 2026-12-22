@@ -1,0 +1,84 @@
+{
+ "idea": "Two lines that would fall apart alone hold each other. The same turn runs through a hair, a molecule, a river and a galaxy.",
+ "symbol": "twist",
+ "format": "16:9",
+ "fps": 24,
+ "bpm": 120,
+ "camera": {
+  "ease": "linear",
+  "cam": {
+   "dist": [
+    2.1,
+    5.2
+   ]
+  },
+  "view": {
+   "roll": [
+    0.78,
+    0.42
+   ],
+   "yaw": [
+    -0.35,
+    0.12
+   ]
+  },
+  "sym": {
+   "phase": [
+    -0.5,
+    1.9
+   ],
+   "radius": 0.42,
+   "turns": 1.1,
+   "thick": 0.42
+  }
+ },
+ "titles": [
+  {
+   "text": "Twain",
+   "from": "mark+1",
+   "at": {
+    "y": 0.7,
+    "size": 0.07
+   },
+   "every": 2,
+   "by": "char"
+  }
+ ],
+ "sound": {
+  "root": "D2",
+  "mode": "dorian",
+  "bed": "warm",
+  "pulse": "soft",
+  "reveal": "mark",
+  "lift": true
+ },
+ "shots": [
+  {"id": "flux", "specimen": "flux", "beats": 2.5, "sound": "electric"},
+  {"id": "hair", "specimen": "sem", "beats": 1.5, "sound": "soft"},
+  {"id": "silk", "specimen": "silk", "beats": 1, "sound": "soft", "view": {"x": 0.62, "y": -0.12, "roll": 0.9}, "cam": {"dist": 1.9}},
+  {"id": "shell", "specimen": "xray", "beats": 1, "sound": "glass"},
+  {"id": "ink", "specimen": "ink", "beats": 2, "sound": "water"},
+  {"id": "c1", "specimen": "crystal", "beats": 0.5, "sound": "glass", "start": 0.5},
+  {"id": "c2", "specimen": "ferro", "beats": 0.5, "sound": "metal"},
+  {"id": "c3", "specimen": "dna", "beats": 0.5, "sound": "paper", "start": 1},
+  {"id": "c4", "specimen": "sem", "beats": 0.5, "sound": "soft", "start": 2},
+  {"id": "dna", "specimen": "dna", "beats": 2, "sound": "glass"},
+  {"id": "mycel", "specimen": "mycel", "beats": 1, "sound": "electric"},
+  {"id": "crystal", "specimen": "crystal", "beats": 1.5, "sound": "glass", "start": 0.1},
+  {"id": "glass", "specimen": "glass", "beats": 1.5, "sound": "glass"},
+  {"id": "ferro", "specimen": "ferro", "beats": 1, "sound": "metal", "start": 1},
+  {"id": "river", "specimen": "river", "beats": 1, "sound": "water"},
+  {"id": "nebula", "specimen": "nebula", "beats": 2, "sound": "electric"},
+  {"id": "d1", "specimen": "silk", "beats": 0.25, "sound": "soft", "start": 1},
+  {"id": "d2", "specimen": "xray", "beats": 0.25, "sound": "glass", "start": 1},
+  {"id": "d3", "specimen": "dna", "beats": 0.25, "sound": "glass", "start": 1},
+  {"id": "d4", "specimen": "ink", "beats": 0.25, "sound": "water", "start": 1},
+  {"id": "d5", "specimen": "glass", "beats": 0.25, "sound": "glass", "start": 1},
+  {"id": "d6", "specimen": "crystal", "beats": 0.25, "sound": "glass", "start": 1},
+  {"id": "d7", "specimen": "scales", "beats": 0.25, "sound": "paper", "start": 1},
+  {"id": "draw", "specimen": "flux", "beats": 1.5, "sound": "electric", "cam": {"dist": [5, 6.3]}, "view": {"roll": [0.42, 0], "yaw": [0.1, 0], "y": [0, -0.2]}, "sym": {"phase": [1.8, 3.1416], "thick": [0.36, 0.2]}, "ease": "inout", "seed": 7},
+  {"id": "part", "specimen": "flux", "beats": 1.25, "sound": "soft", "start": 0.75, "end": [0, 1], "cam": {"dist": [6.3, 6.8]}, "view": {"roll": 0, "yaw": 0, "y": [-0.2, -0.27]}, "sym": {"phase": 3.1416, "thick": [0.2, 0.05]}, "ease": "out", "seed": 7},
+  {"id": "line", "specimen": "line", "beats": 1, "sound": "soft", "end": true, "cam": {"dist": [6.8, 7]}, "view": {"roll": 0, "yaw": 0, "y": [-0.27, -0.3]}, "sym": {"phase": 3.1416, "thick": [0.05, 0.012]}, "ease": "out"},
+  {"id": "mark", "specimen": "mark", "beats": 5, "sound": "glass", "cam": {"dist": 7}, "view": {"roll": 0, "yaw": 0, "y": -0.3}, "end": true, "sym": {"phase": 3.1416, "thick": 0.012}}
+ ]
+}

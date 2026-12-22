@@ -1,0 +1,18 @@
+{
+ "name": "Twain",
+ "invented": true,
+ "belief": "Nothing holds alone",
+ "colors": {
+  "dark": "#050506",
+  "light": "#f4efe6"
+ },
+ "type": {
+  "display": {
+   "family": "Albert Sans",
+   "file": "fonts/AlbertSans-Variable.ttf",
+   "weight": 400,
+   "tracking": -0.03,
+   "licence": "SIL Open Font License 1.1"
+  }
+ }
+}

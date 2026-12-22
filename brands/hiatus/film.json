@@ -1,0 +1,85 @@
+{
+ "idea": "Every beginning is a gap that lets something in. The dark centre of an eye, an eclipse, a stone and a first cell is the same opening.",
+ "symbol": "ring",
+ "format": "16:9",
+ "fps": 24,
+ "bpm": 108,
+ "camera": {
+  "ease": "linear",
+  "cam": {
+   "dist": [
+    2.3,
+    3.3
+   ],
+   "blur": 0.05
+  },
+  "view": {
+   "roll": [
+    0.25,
+    0.05
+   ],
+   "pitch": [
+    0,
+    0.12
+   ],
+   "x": [
+    -0.12,
+    0.05
+   ],
+   "y": [
+    1.14,
+    0.85
+   ]
+  },
+  "sym": {
+   "radius": 1.15,
+   "thick": 0.36
+  }
+ },
+ "titles": [
+  {
+   "text": "Hiatus",
+   "from": "mark+1",
+   "at": {
+    "y": 0.76,
+    "size": 0.07
+   },
+   "every": 2,
+   "by": "char"
+  }
+ ],
+ "sound": {
+  "root": "C2",
+  "mode": "lydian",
+  "bed": "air",
+  "pulse": "none",
+  "reveal": "mark",
+  "lift": true
+ },
+ "shots": [
+  {"id": "corona", "specimen": "corona", "beats": 3, "sound": "electric"},
+  {"id": "iris", "specimen": "iris", "beats": 2, "sound": "soft", "sym": {"radius": [1.18, 1.08]}},
+  {"id": "agate", "specimen": "agate", "beats": 1.5, "sound": "glass"},
+  {"id": "cell", "specimen": "ovum", "beats": 2, "sound": "water"},
+  {"id": "c1", "specimen": "ferro", "beats": 0.5, "sound": "metal"},
+  {"id": "c2", "specimen": "crystal", "beats": 0.5, "sound": "glass", "start": 0.4},
+  {"id": "c3", "specimen": "sem", "beats": 0.5, "sound": "soft"},
+  {"id": "c4", "specimen": "diatom", "beats": 0.5, "sound": "paper"},
+  {"id": "wave", "specimen": "wave", "beats": 1.5, "sound": "metal"},
+  {"id": "ink", "specimen": "ink", "beats": 1.5, "sound": "water"},
+  {"id": "silk", "specimen": "silk", "beats": 1, "sound": "soft"},
+  {"id": "glass", "specimen": "glass", "beats": 1.5, "sound": "glass"},
+  {"id": "diatom", "specimen": "diatom", "beats": 1, "sound": "paper"},
+  {"id": "nebula", "specimen": "nebula", "beats": 1.5, "sound": "electric"},
+  {"id": "d1", "specimen": "agate", "beats": 0.25, "sound": "glass", "start": 2},
+  {"id": "d2", "specimen": "mycel", "beats": 0.25, "sound": "electric"},
+  {"id": "d3", "specimen": "xray", "beats": 0.25, "sound": "glass"},
+  {"id": "d4", "specimen": "flux", "beats": 0.25, "sound": "electric", "start": 1},
+  {"id": "d5", "specimen": "ovum", "beats": 0.25, "sound": "water", "start": 2},
+  {"id": "d6", "specimen": "ferro", "beats": 0.25, "sound": "metal", "start": 1},
+  {"id": "eye", "specimen": "iris", "beats": 2.5, "sound": "soft", "sym": {"radius": [0.55, 1.15]}, "ease": "inout", "cam": {"dist": [3.3, 5.2]}, "view": {"x": [0.1, 0], "y": [0.5, 0], "pitch": 0}},
+  {"id": "draw", "specimen": "flux", "beats": 2, "sound": "electric", "end": [0, 1], "cam": {"dist": [5.2, 6.8]}, "view": {"x": 0, "pitch": 0, "roll": [1.4, 2.35], "y": [0, -0.27]}, "sym": {"radius": [1.15, 0.65], "thick": [0.2, 0.06]}, "ease": "inout"},
+  {"id": "line", "specimen": "line", "beats": 1, "sound": "soft", "end": true, "cam": {"dist": [6.8, 7]}, "view": {"x": 0, "pitch": 0, "roll": [2.35, 2.5], "y": [-0.27, -0.3]}, "sym": {"radius": [0.65, 0.62], "thick": [0.06, 0.012]}, "ease": "out"},
+  {"id": "mark", "specimen": "mark", "beats": 5, "sound": "glass", "end": true, "cam": {"dist": 7}, "view": {"x": 0, "pitch": 0, "roll": 2.5, "y": -0.3}, "sym": {"radius": 0.62, "thick": 0.012}}
+ ]
+}

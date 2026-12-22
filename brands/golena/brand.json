@@ -1,0 +1,9 @@
+{
+ "name": "Golena", "invented": true,
+ "belief": "Every shape is what is left after something was taken away",
+ "never_show": ["scissors, combs, razors, chairs, mirrors, poles", "hair, faces, hands, heads", "the town or any date"],
+ "sources": ["A short brief about an invented barbershop. No site, no logo file."],
+ "colors": {"dark": "#060809", "light": "#efe9dc", "key": "#1f7f78"},
+ "type": {"display": {"family": "Albert Sans", "file": "fonts/AlbertSans-Variable.ttf", "weight": 400, "tracking": -0.03, "licence": "SIL Open Font License 1.1, fonts/OFL.txt, video use allowed"}},
+ "logo": {"file": "", "note": "They have none. The last line of the film can become one if they want it."}
+}

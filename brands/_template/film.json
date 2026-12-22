@@ -1,0 +1,12 @@
+{
+ "idea": "",
+ "symbol": "twist",
+ "format": "16:9", "fps": 24, "bpm": 112,
+ "camera": {"cam": {"dist": [2.2, 5.2]}, "view": {"roll": [0.7, 0.4]}, "sym": {"radius": 0.42, "turns": 1.1, "thick": 0.42, "phase": [0, 1.8]}},
+ "shots": [
+  {"id": "one", "specimen": "sem", "beats": 2, "sound": "soft"},
+  {"id": "mark", "specimen": "mark", "beats": 5, "sound": "glass", "end": true, "cam": {"dist": 7}, "view": {"roll": 0, "y": -0.3}, "sym": {"phase": 3.1416, "thick": 0.012}}
+ ],
+ "titles": [],
+ "sound": {"root": "D2", "mode": "minor", "bed": "warm", "pulse": "none", "reveal": "mark"}
+}

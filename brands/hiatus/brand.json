@@ -1,0 +1,18 @@
+{
+ "name": "Hiatus",
+ "invented": true,
+ "belief": "Everything enters through an opening",
+ "colors": {
+  "dark": "#050506",
+  "light": "#f4efe6"
+ },
+ "type": {
+  "display": {
+   "family": "Albert Sans",
+   "file": "fonts/AlbertSans-Variable.ttf",
+   "weight": 400,
+   "tracking": -0.03,
+   "licence": "SIL Open Font License 1.1"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "__NAME__",
+ "belief": "",
+ "never_show": [],
+ "sources": [],
+ "colors": {"dark": "#050506", "light": "#f4efe6"},
+ "type": {
+  "display": {"family": "Arial", "file": "", "weight": 400, "tracking": -0.03, "licence": ""}
+ },
+ "logo": {"file": "", "note": ""}
+}

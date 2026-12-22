@@ -1,0 +1,34 @@
+{
+ "idea": "A river does not add a bend to the land, it carries away what is not the bend. All through the film the body gets thinner, and what is left is the shape.",
+ "symbol": "bend", "format": "16:9", "fps": 24, "bpm": 96,
+ "camera": {
+  "cam": {"dist": [2.1, 3.7]},
+  "view": {"roll": [2.3, 2.7], "yaw": [-0.22, 0.1], "pitch": [-0.25, -0.08], "x": [0.9, 0.45], "y": [-0.72, -0.9]},
+  "sym": {"radius": 1.0, "turns": 1.95, "thick": [0.44, 0.24], "phase": 0}
+ },
+ "titles": [{"text": "Golena", "from": "mark+1.5", "at": {"y": 0.8, "size": 0.07}, "by": "char", "every": 3}],
+ "sound": {"root": "G1", "mode": "dorian", "bed": "air", "pulse": "none", "reveal": "mark", "lift": true},
+ "shots": [
+  {"id": "rings", "specimen": "rings", "beats": 3, "sound": "glass"},
+  {"id": "cells", "specimen": "cells", "beats": 2, "sound": "water"},
+  {"id": "gorge", "specimen": "gorge", "beats": 2.5, "sound": "wood", "cam": {"dist": [1.45, 1.75]}, "view": {"x": 0.72, "y": [-1.05, -0.95]}},
+  {"id": "shell", "specimen": "xray", "beats": 1.5, "sound": "glass", "cam": {"dist": [1.75, 1.95]}, "view": {"x": 0.95, "y": -0.85}},
+  {"id": "scars", "specimen": "scars", "beats": 2.5, "sound": "paper"},
+  {"id": "bone", "specimen": "bone", "beats": 2, "sound": "soft", "cam": {"dist": [1.7, 1.95]}, "view": {"x": [0.95, 0.85], "y": -0.85}},
+  {"id": "c1", "specimen": "glass", "beats": 0.5, "sound": "glass", "start": 1},
+  {"id": "c2", "specimen": "ferro", "beats": 0.5, "sound": "metal", "start": 1, "cam": {"focus": -0.5, "blur": 0.03}},
+  {"id": "c3", "specimen": "mycel", "beats": 0.5, "sound": "electric", "start": 1},
+  {"id": "ice", "specimen": "ice", "beats": 3.5, "sound": "water"},
+  {"id": "hollow", "specimen": "hollow", "beats": 3, "sound": "electric"},
+  {"id": "d1", "specimen": "rings", "beats": 0.25, "sound": "glass", "start": 1.5},
+  {"id": "d2", "specimen": "gorge", "beats": 0.25, "sound": "wood", "start": 1},
+  {"id": "d3", "specimen": "bone", "beats": 0.25, "sound": "soft", "start": 1},
+  {"id": "d4", "specimen": "cells", "beats": 0.25, "sound": "water", "start": 0.6},
+  {"id": "d5", "specimen": "xray", "beats": 0.25, "sound": "glass", "start": 2},
+  {"id": "d6", "specimen": "scars", "beats": 0.25, "sound": "paper", "start": 2},
+  {"id": "draw", "specimen": "thread", "beats": 2, "sound": "water", "cam": {"dist": [3.7, 6]}, "view": {"yaw": [0.1, 0], "pitch": [-0.08, 0], "roll": [2.64, 2.85], "x": [0.52, 0.06], "y": [-0.87, -0.36]}, "sym": {"radius": [1.0, 0.7], "turns": [1.95, 1.75], "thick": [0.24, 0.09]}, "ease": "inout", "seed": 7},
+  {"id": "part", "specimen": "thread", "beats": 1, "sound": "water", "start": 1.25, "end": [0, 1], "cam": {"dist": [6, 6.8]}, "view": {"yaw": 0, "pitch": 0, "roll": [2.85, 2.9], "x": [0.06, 0.02], "y": [-0.36, -0.33]}, "sym": {"radius": [0.7, 0.57], "turns": [1.75, 1.7], "thick": [0.09, 0.03]}, "ease": "out", "seed": 7},
+  {"id": "line", "specimen": "line", "palette": ["#020608", "#07343a", "#a9dccb", "#fff6e2"], "beats": 1, "sound": "soft", "end": true, "cam": {"dist": [6.8, 7]}, "view": {"yaw": 0, "pitch": 0, "roll": 2.9, "x": 0.02, "y": [-0.33, -0.32]}, "sym": {"radius": [0.57, 0.55], "turns": 1.7, "thick": [0.03, 0.012]}, "ease": "out"},
+  {"id": "mark", "specimen": "mark", "palette": ["#000000", "light"], "beats": 6, "sound": "glass", "end": true, "cam": {"dist": 7}, "view": {"yaw": 0, "pitch": 0, "roll": 2.9, "x": 0.02, "y": -0.32}, "sym": {"radius": 0.55, "turns": 1.7, "thick": 0.012}}
+ ]
+}
