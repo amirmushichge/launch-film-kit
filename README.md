@@ -1,16 +1,15 @@
 # Launch Film Kit
 
-**A template your coding agent uses to make a 15 to 20 second film for your brand,** abstract and close, in the language of
-the biggest brands. The agent finds what your brand believes, turns it into one symbol and shows that symbol in different
-matter, from a molecule to a galaxy. It draws every picture in code and makes the sound. No stock footage, no image or video model.
+**A template your coding agent uses to make an abstract 15 to 20 second film for your brand.** The agent finds the idea behind
+your brand and a simple shape that stands for it, such as a ring or a twist. The film shows that shape in extreme close-up, made of
+hair, glass, ink, bone or star gas. The agent draws every picture in code and makes the sound, without stock footage or a video model.
 
 ## Where it started: the Claude Opus 5.6 film, rebuilt in code
 
 <a href="docs/claude-study.mp4"><img src="docs/claude-study.webp" width="100%" alt="Our rebuild of the Claude Opus 5.6 launch film: one arc seen as a brain scan, a cell, a leaf, a dial, the edge of a star, a road through a forest and a radar, ending with the word Claude"></a>
 
 Anthropic's launch film keeps one arc in the same place and changes what it is made of. I asked Claude Opus 5.6 to rebuild it
-with code alone: 19 pictures in 15 seconds. That worked, so the next question was how to give everyone the same way of thinking
-for their own brand. This kit is the answer.
+with code alone: 19 pictures in 15 seconds. Then I made this kit, so that other people can make a film for their own brand.
 
 [Watch with sound](docs/claude-study.mp4). This is an unofficial study. The idea and design of the film, the Claude name and the logo
 belong to Anthropic, which has no part in this project. The music here is ours. The code of the study is not in the kit, and the kit does not copy that film.
@@ -41,7 +40,7 @@ All three brands are invented. Click a film to watch it with sound.
 
 **The brand:** a barbershop. The name is an Italian word for the land a river leaves beside its bed.<br>
 **The idea:** every shape is what is left after something was taken away.<br>
-**What you see:** the bend of a river, as a gap in planet rings, a gorge, bone, meltwater and star gas. There are no scissors, no chair and no hair.
+**What you see:** the bend of a river, as a gap in planet rings, a gorge, bone, meltwater and star gas. Nothing in the film shows a barbershop.
 
 An agent made Golena with only this repo and a six-line brief. It drew a new symbol and seven materials for it. After that only the
 name was changed and the kit got the fixes the agent had asked for. [Its notes](brands/golena/NOTES.md) show how it got there.
@@ -60,7 +59,7 @@ Open **Claude Code**, **Codex**, **Cursor** or any coding agent in an empty fold
 The agent will:
 
 1. **Check your computer** and ask before installing anything.
-2. **Find the belief:** one sentence that is true about the world and that you have the right to say.
+2. **Find the belief:** one sentence about the world that is true and fits your brand.
 3. **Find the symbol:** one gesture that says it without words. You choose.
 4. **Show real frames,** full size, before it builds the film.
 5. **Build the film,** measure it, have it reviewed and fix it.
